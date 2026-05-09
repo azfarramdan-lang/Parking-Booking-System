@@ -1,0 +1,68 @@
+<!-- public/index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Parking Booking System</title>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Parking Booking System</h1>
+
+        <form id="bookingForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+                required
+            />
+
+            <input
+                type="text"
+                id="plate"
+                placeholder="Car Plate Number"
+                required
+            />
+
+            <select id="slot" required>
+
+                <option value="">Select Parking Slot</option>
+
+                <option value="A1">A1</option>
+                <option value="A2">A2</option>
+                <option value="B1">B1</option>
+                <option value="B2">B2</option>
+
+            </select>
+
+            <input
+                type="time"
+                id="bookingTime"
+                required
+            />
+
+            <button type="submit">
+                Confirm Booking
+            </button>
+
+        </form>
+
+        <h2>Booking List</h2>
+
+        <ul id="bookingList"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
