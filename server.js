@@ -1,23 +1,34 @@
-// server.js
-
 const express = require("express");
-
+const cors = require("cors");
 const path = require("path");
-
-const bookingRoutes = require("./routes/bookingRoutes");
 
 const app = express();
 
+app.use(cors());
 app.use(express.json());
 
 app.use(express.static(path.join(__dirname, "public")));
 
-app.use("/api/bookings", bookingRoutes);
+let bookings = [];
 
-const PORT = 3000;
+app.post("/api/bookings", (req, res) => {
 
-app.listen(PORT, () => {
+  const booking = req.body;
 
-    console.log(`Server running on port ${PORT}`);
+  bookings.push(booking);
 
+  res.json({
+    message: "Booking Successful!",
+  });
+
+});
+
+app.get("/api/bookings", (req, res) => {
+
+  res.json(bookings);
+
+});
+
+app.listen(3000, () => {
+  console.log("Server running on port 3000");
 });

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+
+  <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+  <nav>
+    <h2>Parking Booking System</h2>
+
+    <div>
+      <a href="/">Home</a>
+      <a href="/booking.html">Book Parking</a>
+      <a href="/dashboard.html">Dashboard</a>
+    </div>
+  </nav>
+
+  <div class="container">
+
+    <div class="card">
+
+      <h1>Booking Dashboard</h1>
+
+      <table>
+
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Plate</th>
+            <th>Slot</th>
+            <th>Time</th>
+          </tr>
+        </thead>
+
+        <tbody id="bookingList"></tbody>
+
+      </table>
+
+    </div>
+
+  </div>
+
+  <script src="/dashboard.js"></script>
+
+</body>
+</html>

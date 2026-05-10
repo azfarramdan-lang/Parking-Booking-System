@@ -1,88 +1,83 @@
-/* public/style.css */
+/* css/style.css */
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, sans-serif;
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
 }
 
-body{
-    min-height:100vh;
+nav {
+  background: #222;
+  color: white;
+  padding: 15px 30px;
 
-    display:flex;
-    justify-content:center;
-    align-items:center;
-
-    background-image:url("https://images.unsplash.com/photo-1477959858617-67f85cf4f1df");
-    background-size:cover;
-    background-position:center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
-.container{
-    width:420px;
-
-    padding:30px;
-
-    border-radius:20px;
-
-    background:rgba(255,255,255,0.15);
-    backdrop-filter:blur(10px);
-
-    color:white;
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
 }
 
-h1{
-    text-align:center;
-    margin-bottom:25px;
+.container {
+  width: 90%;
+  max-width: 700px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
 }
 
-h2{
-    margin-top:25px;
-    margin-bottom:15px;
+h1 {
+  margin-top: 0;
 }
 
-form{
-    display:flex;
-    flex-direction:column;
-    gap:15px;
+form {
+  display: flex;
+  flex-direction: column;
 }
 
 input,
 select,
-button{
-    padding:15px;
-
-    border:none;
-    border-radius:10px;
-
-    font-size:16px;
+button {
+  padding: 12px;
+  margin-top: 10px;
+  font-size: 16px;
 }
 
-button{
-    background:#00f5d4;
-    color:black;
-
-    font-weight:bold;
-    cursor:pointer;
+button {
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
 }
 
-button:hover{
-    opacity:0.9;
+button:hover {
+  opacity: 0.8;
 }
 
-#bookingList{
-    list-style:none;
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
 }
 
-#bookingList li{
-    margin-bottom:15px;
+table,
+th,
+td {
+  border: 1px solid #ddd;
+}
 
-    padding:15px;
+th,
+td {
+  padding: 12px;
+  text-align: center;
+}
 
-    border-radius:10px;
-
-    background:rgba(255,255,255,0.2);
-
-    line-height:1.6;
+#message {
+  margin-top: 15px;
+  font-weight: bold;
 }
