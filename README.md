@@ -186,3 +186,19 @@ GET /api/bookings
 # Author
 
 Developed by Azfar Ramdan.
+
+## Deployment
+
+I deploy in the vercel and you can access through this link:
+
+```http
+https://parking-booking-system-nu.vercel.app/
+```
+
+## Presentation Vid
+
+I uploaded my presentation video in this gdrive
+
+```http
+https://drive.google.com/file/d/1vS73LM6gPmNnHJD_YV2yZ3dKZJbGkid2/view?usp=drive_link
+```
